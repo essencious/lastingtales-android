@@ -13,6 +13,7 @@ screens 08 and 11 are drawn by Android, so they aren't ours to build.
 - **Widget and its screens:** native Kotlin, with Jetpack Glance for the widget.
 - **Updater:** reads the latest version from this repo's Releases.
 - Minimum Android version: 8.0 (API 26).
+- Application ID: `io.github.lastingtales`, for good.
 
 ## Widget
 
@@ -116,8 +117,8 @@ progress and the colour theme, and add progress.
 
 ## Updates
 
-- Releases are built and signed by GitHub Actions and published here with a
-  small `latest.json`.
+- Releases are built from `main` and signed by GitHub Actions, then published
+  here with a small `latest.json`. How versions reach `main` is in `CLAUDE.md`.
 - The app checks that file at most once a day. A newer version shows **Update
   available** with **Update** and **Later**. Below the minimum version,
   **Later** isn't offered.
